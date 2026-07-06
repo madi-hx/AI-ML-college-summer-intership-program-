@@ -1,0 +1,37 @@
+                                                                                 DAY-3
+                                                                                -------
+1. Python setup in VS code
+2. Python basics 
+3. Design portfolio website template on figma
+4. Work on html tags in front-end design
+
+DESIGN PRINCIPLE RULES:
+1. Spelling should be correct.(Verify from ChatGPT)
+2. Don't use text over image.
+3. Use proper image area based on the target ratio.
+4. Use proper alignment .
+5. Text size should be more visible.
+
+PYTHON BASICS:
+1. Data types
+2. Initialization
+3. Type casting
+4. Print statement function
+5. User input function
+6. Conditional statement 
+7. Loopings
+8. Decision making 
+9. File handling
+10. Exception handling
+11. OOPS
+12. J son
+13. Range function
+14. Function
+15. Patterns
+
+IMPORTANT POINTS:
+comment - CTRL+/
+
+
+wap to find the bmi index 
+weight/height2
